@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+body {
+    background-color: rgba(17.41, 17.41, 17.41, 1);
+}
+
+/* navbar css start  */
+
+.navbar,
+.hero-section {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* between margin all  */
+.hero-section {
+    margin-top: 2rem;
+    margin-bottom: 6.25rem;
+}
+
+.change-habit {
+    max-width: 75rem;
+    margin: 6.25rem auto;
+
+
+}
+
+.run-section {
+    max-width: 1200px;
+    margin: 6.25rem auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(128, 128, 128, 0.169);
+    padding: 2.56rem;
+    border-radius: 1rem;
+}
+
+.run-image img {
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.run-content h3 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: .87rem;
+    color: white;
+}
+
+.run-content p {
+    color: rgba(255, 255, 255, 0.5);
+    margin-bottom: 1.25rem;
+}
+
+.run-btn {
+    background-color: rgba(230, 83, 60, 1);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 5px 10px;
+    border-radius: 1rem;
+    border: none;
+    margin-right: 1rem;
+}
+
+
+
+.change-habit-content {
+    text-align: center;
+    margin-bottom: 3.62rem;
+}
+
+.card-container .card {
+    width: 231px;
+    text-align: center;
+}
+
+.card img {
+    border-radius: 50%;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+}
+
+.change-habit h3,
+h5 {
+    color: white;
+}
+
+.change-habit h3 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 14px;
+}
+
+.change-habit p {
+    color: rgba(255, 255, 255, 0.5);
+
+}
+
+
+
+.navbar>p {
+    font-size: 2.25rem;
+    font-weight: 800;
+    font-style: italic;
+    color: rgba(230, 83, 60, 1);
+    ;
+
+}
+
+ul li a {
+    color: white;
+    font-size: 1.12rem;
+    text-decoration: none;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+    border: 1px solid rgba(128, 128, 128, 0.24);
+    padding: 7px 5px;
+    border-radius: .99rem;
+}
+
+.first-list {
+    background-color: rgba(230, 83, 60, 1);
+    padding: 3px 5px;
+    border-radius: .98rem;
+    font-weight: 600;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hamburger {
+    color: white;
+    display: none;
+}
+
+/* hero section css start  */
+
+.hero-content {
+    color: white;
+}
+
+.hero-content h2 {
+    font-size: 4.8rem;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 1.75rem;
+}
+
+
+/* button style  */
+.join-btn {
+    background-color: rgba(230, 83, 60, 1);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 5px 10px;
+    border-radius: 1rem;
+    border: none;
+    margin-right: 1rem;
+}
+
+.download-btn {
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 5px 10px;
+    border-radius: 1rem;
+    border: none;
+}
+
+.hero-section {
+    display: flex;
+    /* max-width: 32.5rem; */
+    justify-content: space-between;
+    gap: 10.43rem;
+    /* background-color: rgba(255, 0, 255, 0.264); */
+}
+
+.hero-image {
+    position: relative;
+}
+
+.video-number {
+    color: white;
+    background-color: rgba(128, 128, 128, 0.051);
+    width: 12rem;
+    padding: .5rem .8rem;
+    border-radius: .9rem;
+    position: absolute;
+    top: 15%;
+    left: 65%;
+}
+
+.tutorial-number {
+    color: white;
+    background-color: rgba(128, 128, 128, 0.164);
+    width: 12rem;
+    padding: .5rem .8rem;
+    border-radius: .9rem;
+    position: absolute;
+    top: 70%;
+    left: -20%;
+}
+
+.hero-image img {
+    vertical-align: middle;
+    width: 100%;
+}
+
+/* Responsive section for small device  */
+@media screen and (max-width: 450px) {
+    .hamburger {
+        color: white;
+        display: inline-block;
+    }
+
+    ul {
+        display: none;
+    }
+
+    .hero-section {
+        flex-direction: column;
+    }
+
+    .tutorial-number {
+        left: 5%;
+    }
+
+    .card-container {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+    .run-section {
+        flex-direction: column;
+        gap: 2rem;
+    }
+}
+
+@media screen and (min-width: 450px) and (max-width: 992px) {
+    .hero-section {
+        flex-direction: column;
+    }
+
+
+}
